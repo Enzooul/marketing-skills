@@ -42,8 +42,12 @@ Antes de qualquer trabalho de marketing num projeto novo, rode `marketing-contex
 | "explainer em plano-sequência", "animação em loop do produto" (10–30 s) | `explainer-engaging` |
 | "recortar pessoa/produto do fundo do vídeo", "rotoscopia" | `object-separation` |
 | "efeitos sonoros no vídeo", "som parece bipe barato" | `sound-effects` |
+| "cria um som de X" (clique, sucesso, passo, porta, ambiente, som de jogo), "sons para o app/jogo", "como esse áudio soa?" | `earshot` |
+| "trilha sonora realista para o vídeo", "som de filme com gravações reais e licenças" | `real-sound` |
 
 As seis skills de vídeo acima vêm de `Barty-Bart/motion-graphics` (MIT, commit `3d83d98`). Precisam de `node`, `ffmpeg` e `python3`; a `motion-broll` instala Playwright com `scripts/setup.sh`, e a `object-separation` baixa o modelo SAM 2 na primeira vez (roda melhor no computador do usuário, com GPU).
+
+`earshot` e `real-sound` vêm de `Leonxlnx/earshot` (MIT, commit `7a7f7c5`) e precisam do programa `earshot`, que não fica no repositório. Se `earshot` não existir na sessão, instale: `pip install "earshot[mcp] @ git+https://github.com/Leonxlnx/earshot@7a7f7c5c70d4a763a1eca4b3666af7c77e313f97"` (o nome `earshot` no PyPI é de outro projeto). Os recursos de "escuta" (`describe`, `match`, `critique`) pedem o extra `listen` (~1,1 GB de modelos); a crítica pelo Gemini só com chave e permissão do usuário.
 | "sequência de e-mails", "e-mail de boas-vindas", "nutrição" | `email-sequence` |
 | "e-mail frio", "prospecção" | `cold-email` |
 | "anúncios", "Google Ads/Meta Ads", "tráfego pago" | `paid-ads`; só os textos/criativos: `ad-creative` |
