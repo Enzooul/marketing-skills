@@ -36,6 +36,14 @@ Antes de qualquer trabalho de marketing num projeto novo, rode `marketing-contex
 | "crescer no X/Twitter", "thread" | `x-twitter-growth` |
 | "LinkedIn" (perfil, post, estratégia, conexões, métricas) | `linkedin-skills` |
 | "YouTube", "roteiro de vídeo", "Reels/Shorts" | `video-content-strategist`; transcrição/busca no YouTube: `youtube-full` |
+| "motion graphics no meu vídeo", "B-roll animado", "inserts animados" | `motion-broll` |
+| "vídeo promo curto/hype", "teaser de lançamento" (12–20 s) | `explainer-high-energy` |
+| "vídeo demo do produto", "como funciona" (45–90 s) | `explainer-default` |
+| "explainer em plano-sequência", "animação em loop do produto" (10–30 s) | `explainer-engaging` |
+| "recortar pessoa/produto do fundo do vídeo", "rotoscopia" | `object-separation` |
+| "efeitos sonoros no vídeo", "som parece bipe barato" | `sound-effects` |
+
+As seis skills de vídeo acima vêm de `Barty-Bart/motion-graphics` (MIT, commit `3d83d98`). Precisam de `node`, `ffmpeg` e `python3`; a `motion-broll` instala Playwright com `scripts/setup.sh`, e a `object-separation` baixa o modelo SAM 2 na primeira vez (roda melhor no computador do usuário, com GPU).
 | "sequência de e-mails", "e-mail de boas-vindas", "nutrição" | `email-sequence` |
 | "e-mail frio", "prospecção" | `cold-email` |
 | "anúncios", "Google Ads/Meta Ads", "tráfego pago" | `paid-ads`; só os textos/criativos: `ad-creative` |
