@@ -61,7 +61,19 @@ Antes de qualquer trabalho de marketing num projeto novo, rode `marketing-contex
 | "manual da marca", "tom de voz" | `brand-guidelines` |
 | "ROI da campanha", "atribuição" | `campaign-analytics` |
 | "GA4", "Tag Manager", "rastreamento" | `analytics-tracking` |
-| "aprende meu jeito de escrever a partir dos meus posts" | `brand-voice` (ignore a seção "Affaan / ECC Defaults": é a voz do autor) |
+| "aprende meu jeito de escrever a partir dos meus posts", "usa a minha voz" | `brand-voice` (voz padrão: a seção "Affaan / ECC Defaults"; veja abaixo) |
 | "publica esse vídeo no TikTok/Shorts/Reels" | `short-video-distribution` (confere o arquivo e escreve as legendas; publicar só com o "sim" do usuário) |
 
 As skills `ig-*` vêm de github.com/Jakeschincariol/instagram-agent-skill (MIT, commit d03c56b; licença e README em `docs/instagram-agent-skill/`). Elas escrevem em inglês por padrão: peça o texto em português. Nunca publicam nada; o usuário posta. O perfil de voz (`voice.md`) que elas leem em `~/.claude/instagram/` se perde quando a sessão na nuvem termina: guarde a versão preenchida em `docs/instagram-agent-skill/voice.md` e copie para lá no começo da sessão.
+
+**Voz padrão do usuário** (escolhida por ele em 28/11/2026): a seção "Affaan / ECC Defaults" da skill `brand-voice`. Vale para textos de marketing e redes, inclusive nas skills `ig-*`, sempre em português, até que exista um perfil feito a partir de posts reais do usuário (esse perfil prevalece). Em português, a voz é:
+
+- direta, enxuta e concreta;
+- detalhes, mecanismos, provas e números no lugar de adjetivos;
+- parênteses só para qualificar, delimitar ou esclarecer;
+- maiúsculas normais, sem caixa alta para chamar atenção;
+- perguntas raras, nunca como isca;
+- tom que pode ser afiado, franco, cético ou seco;
+- transições que se justificam, sem enfeite para "suavizar".
+
+As "Hard Bans" da `brand-voice` (frases e vícios proibidos) continuam valendo. Essa voz é só para conteúdo; nas conversas com o usuário, o tom segue didático, como pedido no início deste arquivo.
