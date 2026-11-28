@@ -61,5 +61,7 @@ Antes de qualquer trabalho de marketing num projeto novo, rode `marketing-contex
 | "manual da marca", "tom de voz" | `brand-guidelines` |
 | "ROI da campanha", "atribuição" | `campaign-analytics` |
 | "GA4", "Tag Manager", "rastreamento" | `analytics-tracking` |
+| "aprende meu jeito de escrever a partir dos meus posts" | `brand-voice` (ignore a seção "Affaan / ECC Defaults": é a voz do autor) |
+| "publica esse vídeo no TikTok/Shorts/Reels" | `short-video-distribution` (confere o arquivo e escreve as legendas; publicar só com o "sim" do usuário) |
 
 As skills `ig-*` vêm de github.com/Jakeschincariol/instagram-agent-skill (MIT, commit d03c56b; licença e README em `docs/instagram-agent-skill/`). Elas escrevem em inglês por padrão: peça o texto em português. Nunca publicam nada; o usuário posta. O perfil de voz (`voice.md`) que elas leem em `~/.claude/instagram/` se perde quando a sessão na nuvem termina: guarde a versão preenchida em `docs/instagram-agent-skill/voice.md` e copie para lá no começo da sessão.
